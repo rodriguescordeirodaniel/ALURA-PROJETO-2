@@ -1,0 +1,33 @@
+body {
+    background-color: #3f1e00;
+    color: rgb(255, 255, 255);
+    font-family: "Anton", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    margin: 0;
+}
+
+button {
+    background-color: #221200e7;
+    color: white;
+    font-family: "Anton", sans-serif;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display:block;
+}
+
+main {
+    text-align: center;
+    max-width: 90%;
+}
+
+img {
+    max-width: 150%;
+}
